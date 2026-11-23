@@ -44,6 +44,14 @@ const navItems = [
       href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"
     />
     {jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
+    <!-- Google tag (GA4 웹 스트림, 속성 551127554) -->
+    <script is:inline async src="https://www.googletagmanager.com/gtag/js?id=G-TD4GQ0CL1N"></script>
+    <script is:inline>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-TD4GQ0CL1N');
+    </script>
     <!-- AdSense: 승인 후 아래 주석을 풀고 client ID 를 넣는다. 승인 전에는 광고 자리만 둔다. -->
     <!-- <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script> -->
   </head>
